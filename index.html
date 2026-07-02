@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddhant Kumar Tiwari | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Siddhant Kumar Tiwari — Computer Science Engineering student and aspiring Full Stack Developer. Explore projects, skills, and experience." />
+  <meta name="keywords" content="Siddhant Kumar Tiwari, Full Stack Developer, Frontend Developer, Portfolio, Python, JavaScript" />
+  <meta name="author" content="Siddhant Kumar Tiwari" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Siddhant Kumar Tiwari | Full Stack Developer" />
+  <meta property="og:description" content="Computer Science Engineering student and aspiring Full Stack Developer. Explore my projects and skills." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:,">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===== Preloader ===== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-bracket">&lt;</span>
+      <span class="loader-name">SKT</span>
+      <span class="loader-bracket">/&gt;</span>
+    </div>
+  </div>
+
+  <!-- ===== Scroll Progress Bar ===== -->
+  <div id="scroll-progress"></div>
+
+  <!-- ===== Cursor Glow (desktop only, added via JS) ===== -->
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="logo">SK<span>T</span></a>
+
+      <button id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button id="theme-toggle" aria-label="Toggle dark and light mode">
+        <i class="fa-solid fa-sun"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero Section ===== -->
+    <section id="hero">
+      <canvas id="particles-canvas"></canvas>
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Hello, I'm</p>
+          <h1 class="hero-name">Siddhant Kumar Tiwari</h1>
+          <h2 class="hero-role">
+            <span id="typing-text"></span><span class="cursor-blink">|</span>
+          </h2>
+          <p class="hero-summary">
+            Computer Science Engineering student skilled in Python, C, SQL, HTML, CSS, and JavaScript.
+            Passionate about software development, UI innovation, and building scalable applications.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="assets/resume.pdf" class="btn btn-primary ripple" download>
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline ripple">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/siddhant07tiwari" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/siddhant-tiwari" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:siddhant93048@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+919304841312" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="profile-ring">
+            <img src="images/profile.jpg" alt="Siddhant Kumar Tiwari" class="profile-image">
+            </div>
+            <i class="fa-brands fa-python floating-icon icon-1"></i>
+            <i class="fa-brands fa-js floating-icon icon-2"></i>
+            <i class="fa-brands fa-html5 floating-icon icon-3"></i>
+            <i class="fa-brands fa-css3-alt floating-icon icon-4"></i>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">About Me</p>
+        <h2 class="section-title reveal">Turning ideas into <span class="gradient-text">working software</span></h2>
+
+        <div class="about-grid">
+          <p class="about-text reveal">
+            I'm a Computer Science Engineering student skilled in Python, C, SQL, HTML, CSS, and JavaScript.
+            I have hands-on experience in responsive web development, problem solving, and full stack fundamentals
+            gained through projects, hackathons, and internship training. I'm passionate about software development,
+            UI innovation, and building applications that scale.
+          </p>
+
+          <div class="stats-grid reveal">
+            <div class="stat-card">
+              <div class="stat-number" data-target="7.63" data-decimal="true">0</div>
+              <p class="stat-label">CGPA</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="2">0</div>
+              <p class="stat-label">Projects</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="2">0</div>
+              <p class="stat-label">Certifications</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="150" data-suffix="+">0</div>
+              <p class="stat-label">LeetCode Problems</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section id="skills" class="section alt-bg">
+      <div class="container">
+        <p class="section-eyebrow reveal">What I Work With</p>
+        <h2 class="section-title reveal">Skills &amp; <span class="gradient-text">Technologies</span></h2>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <i class="fa-brands fa-python skill-icon"></i>
+            <h3>Python</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="85"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-solid fa-c skill-icon"></i>
+            <h3>C</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="75"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-brands fa-html5 skill-icon"></i>
+            <h3>HTML</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-brands fa-css3-alt skill-icon"></i>
+            <h3>CSS</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="88"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-brands fa-js skill-icon"></i>
+            <h3>JavaScript</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="80"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-solid fa-database skill-icon"></i>
+            <h3>SQL</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="78"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-brands fa-github skill-icon"></i>
+            <h3>GitHub</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="82"></div></div>
+          </div>
+          <div class="skill-card reveal">
+            <i class="fa-solid fa-code skill-icon"></i>
+            <h3>VS Code</h3>
+            <div class="progress-bar"><div class="progress-fill" data-progress="90"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education Section ===== -->
+    <section id="education" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">Academic Background</p>
+        <h2 class="section-title reveal">Education <span class="gradient-text">Timeline</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-year">2023 — 2027</span>
+              <h3>B.Tech in Computer Science Engineering</h3>
+              <p>Bonam Venkata Chalamayya Institute of Technology &amp; Science</p>
+              <span class="timeline-badge">CGPA: 7.63</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience Section ===== -->
+    <section id="experience" class="section alt-bg">
+      <div class="container">
+        <p class="section-eyebrow reveal">Internship</p>
+        <h2 class="section-title reveal">Work <span class="gradient-text">Experience</span></h2>
+
+        <div class="experience-card reveal">
+          <div class="experience-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="experience-details">
+            <div class="experience-head">
+              <h3>Python Full Stack Development Virtual Internship</h3>
+              <span class="experience-company">Talent Shine</span>
+            </div>
+            <ul class="experience-list">
+              <li>Worked on Python Full Stack concepts.</li>
+              <li>Developed responsive frontend pages.</li>
+              <li>Built interfaces using HTML, CSS and JavaScript.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects Section ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">Recent Work</p>
+        <h2 class="section-title reveal">Featured <span class="gradient-text">Projects</span></h2>
+
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <div class="project-image">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <div class="project-body">
+              <h3>Course Craft</h3>
+              <p class="project-subtitle">Online Learning Platform</p>
+              <p class="project-desc">
+                An interactive online learning platform created during a hackathon featuring responsive
+                frontend interfaces, accessibility improvements, and user-friendly navigation.
+              </p>
+              <div class="tech-badges">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/siddhant07tiwari" target="_blank" rel="noopener" class="btn btn-small btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-small btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-image">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="project-body">
+              <h3>Strong Password Detector</h3>
+              <p class="project-subtitle">Security Utility</p>
+              <p class="project-desc">
+                Python application that checks password strength using validation, scoring logic,
+                and pattern detection.
+              </p>
+              <div class="tech-badges">
+                <span>Python</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/siddhant07tiwari" target="_blank" rel="noopener" class="btn btn-small btn-outline">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#" class="btn btn-small btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Achievements Section ===== -->
+    <section id="achievements" class="section alt-bg">
+      <div class="container">
+        <p class="section-eyebrow reveal">Milestones</p>
+        <h2 class="section-title reveal">Achievements</h2>
+
+        <div class="achievements-grid">
+          <div class="achievement-card reveal">
+            <div class="achievement-number" data-target="150" data-suffix="+">0</div>
+            <p>LeetCode Problems Solved</p>
+          </div>
+          <div class="achievement-card reveal">
+            <i class="fa-solid fa-trophy achievement-icon"></i>
+            <p>Participated in Hackathons</p>
+          </div>
+          <div class="achievement-card reveal">
+            <i class="fa-solid fa-lightbulb achievement-icon"></i>
+            <p>Passionate Problem Solver</p>
+          </div>
+          <div class="achievement-card reveal">
+            <div class="achievement-number" data-target="2">0</div>
+            <p>Responsive Projects Built</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certifications Section ===== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <p class="section-eyebrow reveal">Credentials</p>
+        <h2 class="section-title reveal">Certifications</h2>
+
+        <div class="cert-grid">
+          <div class="cert-card reveal">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>HackerRank Basic SQL</h3>
+            <p>Verified certification in fundamental SQL concepts and querying.</p>
+          </div>
+          <div class="cert-card reveal">
+            <i class="fa-solid fa-certificate cert-icon"></i>
+            <h3>Python Full Stack Development</h3>
+            <p>Talent Shine — Virtual internship &amp; training certification.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+    <section id="contact" class="section alt-bg">
+      <div class="container">
+        <p class="section-eyebrow reveal">Get In Touch</p>
+        <h2 class="section-title reveal">Let's <span class="gradient-text">Connect</span></h2>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span>Email</span>
+                <a href="mailto:siddhant93048@gmail.com">siddhant93048@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+919304841312">+91-9304841312</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <span>GitHub</span>
+                <a href="https://github.com/siddhant07tiwari" target="_blank" rel="noopener">siddhant07tiwari</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fa-brands fa-linkedin"></i>
+              <div>
+                <span>LinkedIn</span>
+                <a href="https://linkedin.com/in/siddhant-tiwari" target="_blank" rel="noopener">siddhant-tiwari</a>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <input type="text" id="name" name="name" placeholder=" " autocomplete="name" />
+              <label for="name">Your Name</label>
+              <span class="error-msg" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " autocomplete="email" />
+              <label for="email">Your Email</label>
+              <span class="error-msg" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder=" " />
+              <label for="subject">Subject</label>
+              <span class="error-msg" id="subject-error"></span>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="5" placeholder=" "></textarea>
+              <label for="message">Message</label>
+              <span class="error-msg" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary ripple full-width">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Success Popup ===== -->
+  <div id="success-popup" class="popup">
+    <div class="popup-content">
+      <i class="fa-solid fa-circle-check"></i>
+      <h3>Message Sent!</h3>
+      <p>Thanks for reaching out. I'll get back to you soon.</p>
+      <button id="popup-close" class="btn btn-primary">Close</button>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container footer-content">
+      <a href="#hero" class="logo">SK<span>T</span></a>
+      <div class="footer-socials">
+        <a href="https://github.com/siddhant07tiwari" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/siddhant-tiwari" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:siddhant93048@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Siddhant Kumar Tiwari. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
